@@ -1,15 +1,15 @@
 {
     "schema":  3,
     "channel":  "stable",
-    "version":  "2.0.6",
+    "version":  "2.0.7",
     "platform":  "windows-x64",
-    "released_at":  "2026-10-27T09:01:45Z",
-    "notes":  "Migrazione repository a RedescoProgettiSoftware; aggiornamenti compatibili con le build esistenti.",
+    "released_at":  "2026-11-17T15:56:53Z",
+    "notes":  "Aggiornamento traduzione AI Claude/ChatGPT",
     "artifact":  {
-                     "url":  "https://github.com/RedescoProgettiSoftware/PWA_DLO_Release/releases/download/v2.0.6/InspectionReportMAE-2.0.6-win-x64.maeupdate",
-                     "filename":  "InspectionReportMAE-2.0.6-win-x64.maeupdate",
-                     "size":  15788068,
-                     "sha256":  "3356903683401a76517205086510b020e1482733c1e9f9c1f57f2c7bc9c52df7",
+                     "url":  "https://github.com/RedescoProgettiSoftware/PWA_DLO_Release/releases/download/v2.0.7/InspectionReportMAE-2.0.7-win-x64.maeupdate",
+                     "filename":  "InspectionReportMAE-2.0.7-win-x64.maeupdate",
+                     "size":  29080100,
+                     "sha256":  "ddaf6342bbcaf3e7cb6f15c74514ddd59a00156e7854fe0ae8d29b43e95d74a0",
                      "encryption":  {
                                         "algorithm":  "AES-256-GCM",
                                         "key_id":  "inspection-report-mae-c23fc5674552aa4e"
@@ -17,7 +17,7 @@
                      "signature":  {
                                        "algorithm":  "Ed25519",
                                        "scope":  "artifact-v1",
-                                       "value":  "QM0VoZT2Mk65H6pFz4ZASYdF7ae+OQWWQMBhprxW7UDbqd24gZSqoH0Qu1ImbT/tHMO06RmD+jOMe7aXIkyhCQ=="
+                                       "value":  "+H2rdmkcjO++IzS3vL4wn51FVLgSjvTyWyS+AqTeQie4Hmd+L5X6Tr83CdjM1smbunVKDs9fSMKQdKYHXnzBAg=="
                                    }
                  }
 }
