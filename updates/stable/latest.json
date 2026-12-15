@@ -1,15 +1,15 @@
 {
     "schema":  3,
     "channel":  "stable",
-    "version":  "2.0.7",
+    "version":  "2.0.8",
     "platform":  "windows-x64",
-    "released_at":  "2026-11-17T15:56:53Z",
-    "notes":  "Aggiornamento traduzione AI Claude/ChatGPT",
+    "released_at":  "2026-12-15T11:28:39Z",
+    "notes":  "Sistemato drag and drop",
     "artifact":  {
-                     "url":  "https://github.com/RedescoProgettiSoftware/PWA_DLO_Release/releases/download/v2.0.7/InspectionReportMAE-2.0.7-win-x64.maeupdate",
-                     "filename":  "InspectionReportMAE-2.0.7-win-x64.maeupdate",
+                     "url":  "https://github.com/Organizzazione-Redesco-Sviluppo/PWA_DLO_Release/releases/download/v2.0.8/InspectionReportMAE-2.0.8-win-x64.maeupdate",
+                     "filename":  "InspectionReportMAE-2.0.8-win-x64.maeupdate",
                      "size":  29080100,
-                     "sha256":  "ddaf6342bbcaf3e7cb6f15c74514ddd59a00156e7854fe0ae8d29b43e95d74a0",
+                     "sha256":  "0a48c6169d127a55ab6689c18f9ea4ffe73fd07b0e155531a44fd17d524a4d94",
                      "encryption":  {
                                         "algorithm":  "AES-256-GCM",
                                         "key_id":  "inspection-report-mae-c23fc5674552aa4e"
@@ -17,7 +17,7 @@
                      "signature":  {
                                        "algorithm":  "Ed25519",
                                        "scope":  "artifact-v1",
-                                       "value":  "+H2rdmkcjO++IzS3vL4wn51FVLgSjvTyWyS+AqTeQie4Hmd+L5X6Tr83CdjM1smbunVKDs9fSMKQdKYHXnzBAg=="
+                                       "value":  "gzJBvGvncojXcoBldBjx3HGvb5bAZP707BfbzoEeTTEEtYd/8k6enNNQG8wSjoxOQg7YCb4EW5m3bVP+DtXuCQ=="
                                    }
                  }
 }
